@@ -24,3 +24,21 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .random-num-genrator-container {
+    padding: 15px;
+  }
+
+  .heading {
+    font-size: 20px;
+  }
+
+  .generate-button {
+    width: 100%; /* full width button on mobile */
+    margin-top: 10px;
+  }
+}
